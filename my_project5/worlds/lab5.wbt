@@ -1,0 +1,74 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "../protos/LineG.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/k-team/khepera1/protos/Khepera1.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.4487616250187389 0.18428413273586858 0.8744440304172302 2.4520980770844005
+  position 2.438383993283731 -0.6977465440366426 2.620850356350148
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 15 15
+  floorAppearance PBRAppearance {
+    roughness 1
+    metalness 0
+  }
+}
+LineG {
+  translation 1 0 0
+}
+Khepera1 {
+  translation 0.998888 1.54141 -0.00953116
+  rotation -0.016104063214731793 -0.023037597729080424 -0.9996048860619124 1.1898780986538613
+  controller "lab5"
+  extensionSlot [
+    DistanceSensor {
+      translation 0.025 0.015 0.005
+      rotation 0 1 0 1.5708
+      name "ir_left"
+      lookupTable [
+        0 1000 0
+        0.005 800 0
+        0.01 500 0
+        0.02 200 0
+        0.03 0 0
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0.025 0 0.005
+      rotation 0 1 0 1.5708
+      name "ir_center"
+      lookupTable [
+        0 1000 0
+        0.005 800 0
+        0.01 500 0
+        0.02 200 0
+        0.03 0 0
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0.025 -0.015 0.005
+      rotation 0 1 0 1.5708
+      name "ir_right"
+      lookupTable [
+        0 1000 0
+        0.005 800 0
+        0.01 500 0
+        0.02 200 0
+        0.03 0 0
+      ]
+      type "infra-red"
+    }
+  ]
+}

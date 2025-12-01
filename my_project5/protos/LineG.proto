@@ -1,0 +1,49 @@
+#VRML_SIM R2025a utf8
+PROTO LineG [
+  field SFVec3f translation 0 0 0
+  field SFRotation rotation 0 1 0 0
+  field SFString name "line_G"
+]
+{
+  Solid {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    children [
+      # Вертикальная часть буквы Г (длинная - 1.6м)
+      Transform {
+        translation 0 0.8 0.001  # Немного приподнять над поверхностью
+        children [
+          Shape {
+            geometry Box {
+              size 0.01 1.6 0.002  # Узкая линия для следования
+            }
+            appearance Appearance {
+              material Material {
+                diffuseColor 0 0 0  # Черный цвет линии
+              }
+            }
+          }
+        ]
+      }
+      # Горизонтальная часть буквы Г (короткая - 0.8м)
+      Transform {
+        translation 0.4 0.1 0.001  # Немного приподнять над поверхностью
+        children [
+          Shape {
+            geometry Box {
+              size 0.8 0.01 0.002  # Узкая линия для следования
+            }
+            appearance Appearance {
+              material Material {
+                diffuseColor 0 0 0  # Черный цвет линии
+              }
+            }
+          }
+        ]
+      }
+    ]
+    # Убираем boundingObject полностью - линия становится чисто визуальной
+    locked TRUE
+  }
+}

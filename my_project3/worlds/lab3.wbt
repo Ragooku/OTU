@@ -1,0 +1,27 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/bitcraze/crazyflie/protos/Crazyflie.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.23748656581875885 0.1230546318136222 -0.9635650931020833 2.215445578153811
+  position 0.8091120996816854 0.8948661643930745 0.62669489711384
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 2 2
+}
+Crazyflie {
+  hidden linearVelocity_0 3.819545497133262e-09 5.044881065387949e-16 3.87177468665631e-05
+  hidden angularVelocity_0 4.095704616205863e-15 1.025563090560334e-08 -1.3320581389880223e-15
+  translation 0.1217460284714729 -1.6503486197325682e-16 0.12698719947278975
+  rotation -1.1695882667525122e-07 -0.9999999999809858 6.165604963535061e-06 1.2137448283403878e-09
+  controller "my_controller_lab3"
+}
